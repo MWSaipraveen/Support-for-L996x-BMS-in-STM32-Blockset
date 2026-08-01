@@ -1,4 +1,4 @@
-# STMicroelectronics L9962/L9961 (L996x) BMS support in MathWorks STM32 Microcontroller Blockset
+# STMicroelectronics L9962 BMS support in MathWorks STM32 Microcontroller Blockset
 
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=MWSaipraveen/Support-for-L996x-BMS-in-STM32-Blockset)
 
